@@ -1,0 +1,143 @@
+# Foundation Model Robustness Study - Git Ignore
+
+# =============================================================================
+# Large Data Files (not tracked - must be downloaded separately)
+# =============================================================================
+*.dcm
+*.dicom
+*.nii
+*.nii.gz
+*.tar
+*.tar.gz
+*.zip
+
+# RSNA dataset
+stage_2_train_images/
+rsna_images/
+rsna/
+
+# NIH dataset
+images/
+nih_images/
+nih/
+
+# Model weights (auto-downloaded)
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+chexzero_weights/
+model_weights/
+
+# =============================================================================
+# Results and Outputs (generated locally)
+# =============================================================================
+results/*.csv
+results/*.json
+results/*.pkl
+results/*.png
+results/*.pdf
+!results/.gitkeep
+
+figures/*.png
+figures/*.pdf
+figures/*.svg
+!figures/.gitkeep
+
+# Prediction files
+*_predictions.csv
+*_predictions_full.csv
+*_summary.csv
+
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# =============================================================================
+# Jupyter Notebooks
+# =============================================================================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*-checkpoint.ipynb
+
+# Notebook metadata
+.jupyter/
+
+# =============================================================================
+# IDE and Editor Files
+# =============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# =============================================================================
+# OS Files
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Google Colab
+# =============================================================================
+sample_data/
+drive/
+
+# =============================================================================
+# Logs and Temporary Files
+# =============================================================================
+*.log
+*.tmp
+*.temp
+logs/
+tmp/
+temp/
+
+# =============================================================================
+# Secrets and Credentials
+# =============================================================================
+.env
+.env.local
+*.key
+*.pem
+kaggle.json
+credentials.json

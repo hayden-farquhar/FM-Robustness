@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Foundation Model Robustness to Technical Acquisition Parameters in Chest X-Ray AI"
+type: software
+authors:
+  - family-names: "Farquhar"
+    given-names: "Hayden"
+    orcid: "https://orcid.org/0000-0000-0000-0000"  # Update with actual ORCID
+repository-code: "https://github.com/[username]/fm-robustness-cxr"
+license: MIT
+version: "1.0.0"
+date-released: "2026-01-22"
+abstract: >-
+  Code and analysis pipelines for examining foundation model robustness 
+  to technical acquisition parameters (AP vs PA view type) in chest X-ray 
+  pneumonia detection. Includes evaluation of DenseNet-121, BiomedCLIP, 
+  RAD-DINO, and CheXzero on RSNA (n=26,684) and NIH ChestX-ray14 (n=112,120) 
+  datasets.
+keywords:
+  - foundation models
+  - chest x-ray
+  - pneumonia detection
+  - algorithmic fairness
+  - acquisition parameters
+  - view type bias
+  - medical imaging AI
+preferred-citation:
+  type: article
+  authors:
+    - family-names: "Farquhar"
+      given-names: "Hayden"
+  title: "Foundation Model Robustness to Technical Acquisition Parameters in Chest X-Ray AI: A Multi-Architecture Comparative Study"
+  journal: "[Journal Name]"
+  year: 2026
+  # doi: "10.xxxx/xxxxxx"  # Uncomment and update when DOI is assigned
